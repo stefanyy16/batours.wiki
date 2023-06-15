@@ -54,6 +54,9 @@ Collaborative Filtering models are known for their ability to provide personaliz
 Batours is an application built using Kotlin programming language, you can see all the mobile development code in this [repository](https://github.com/ZaeRaihan/BATOURS-Mobile.git) and to see the application usage guide you can see the following link.
 
 ## User Interface
+![WhatsApp Image 2023-06-16 at 01 55 07](https://github.com/stefanyy16/batours/assets/104126597/ad71a36b-72ec-4a62-a4ee-974d31edd21b)
+
+
 ## How to Clone this Project
 
 ## How to Get Google Maps API key
