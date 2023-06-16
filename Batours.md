@@ -39,7 +39,7 @@ With an overwhelming number of travel options available today, it can be challen
 
 
 # Machine Learning
-You can see all the machine learning code in this **_tar masukin link jangan lupa!!! FANYYYY_**
+You can see all the machine learning code in this [ML](https://github.com/ZaeRaihan/BATOURS-ML.git)
 
 ## Model
 ### Recommendation System - Collaborative Filtering
@@ -66,7 +66,7 @@ Batours is an application built using Kotlin programming language, you can see a
 ## Clone project ini android studio
 * * Open the android studio
 * Click menu file -> new -> project from version control
-* Enter the cat pedigree app repository link https://github.com/cat-pedigree/app.git
+* Enter the **batours ** app repository [repository link](https://github.com/ZaeRaihan/BATOURS-API.git)
 * Please wait gradle project synchronization
 * End
 
