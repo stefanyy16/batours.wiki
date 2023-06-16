@@ -48,7 +48,7 @@ Collaborative Filtering models are known for their ability to provide personaliz
 ## Repository
 
 ## Dataset 
-1. Kaggle dataset (masukin dataset)
+1. [Kaggle Dataset](https://www.kaggle.com/datasets/aprabowo/indonesia-tourism-destination)
 
 # Mobile Development 
 Batours is an application built using Kotlin programming language, you can see all the mobile development code in this [repository](https://github.com/ZaeRaihan/BATOURS-Mobile.git) and to see the application usage guide you can see the following link.
