@@ -33,7 +33,7 @@ With an overwhelming number of travel options available today, it can be challen
 ## Repository
 | Name | Link Repository |
 | --- | --- |
-| Machine Learning | Link ML |
+| Machine Learning | [Repository Machine Learning](https://github.com/ZaeRaihan/BATOURS-ML.git) |
 | Mobile Development | [Repository Mobile Development](https://github.com/ZaeRaihan/BATOURS-Mobile.git) |
 | Cloud Computing | [Repository Cloud Computing](https://github.com/ZaeRaihan/BATOURS-API.git) |
 
@@ -58,34 +58,16 @@ Batours is an application built using Kotlin programming language, you can see a
 
 
 ## How to Clone this Project
+* You can clone the batours application 
+* Open in androd studio
+* Please wait geadle project synchronization
+* End
 
-## How to Get Google Maps API key
-## API 
-### Express API Starter
-**Dev Setup**
-* Nodejs - Express
-* Docker
-* Docker Compose
+## Clone project ini android studio
+* * Open the android studio
+* Click menu file -> new -> project from version control
+* Enter the cat pedigree app repository link https://github.com/cat-pedigree/app.git
+* Please wait gradle project synchronization
+* End
 
-**Environtment Setup**
-* CLone this [repository](https://github.com/ZaeRaihan/BATOURS-API.git)
-* Copy .env.local to .env
-* If you want up to server use .env.production
-* Copy config.example.json to config.json
-* Set your environment too
-
-**Mongodb User Setup**
-* Copy init-mongo.example.js to init-mongo.js
-* Change up to you
-
-
-
-
-
-
-
-
-
-
-
-
+# Cloud Computing
